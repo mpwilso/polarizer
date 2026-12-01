@@ -55,7 +55,7 @@ polarizer = "polarizer.cli:main"
 [dependency-groups]
 dev = [
     "pytest==9.1.1",
-    "ruff==0.17.2",
+    "ruff==0.17.6",
     # The otel extra, so the tests can use the SDK's in-memory exporter and build the OTLP one.
     "opentelemetry-sdk==1.45.1",
     "opentelemetry-exporter-otlp-proto-http==1.45.1",
